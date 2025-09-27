@@ -41,15 +41,15 @@ export default function App() {
                 <div className="hero p-12 rounded-2xl bg-glass border border-white/6">
                   <div className="flex flex-col md:flex-row items-center gap-8">
                     <div className="flex-1">
-                      <h1 className="text-4xl font-extrabold mb-2">Beautiful Fullstack App</h1>
-                      <p className="text-slate-300 mb-4">React + Tailwind + Express + Prisma — sign in to get started.</p>
+                      <h1 className="text-4xl font-extrabold mb-2">Fullstack App</h1>
+                      <p className="text-slate-300 mb-4">React + Tailwind + Express + Prisma (Postgres) — sign in to get started.</p>
                       <div className="flex gap-3">
                         <Link to="/login" className="btn btn-primary">Login</Link>
                         <Link to="/register" className="btn btn-ghost">Create account</Link>
                       </div>
                     </div>
                     <div className="w-56 h-56 rounded-xl bg-gradient-to-br from-[var(--primary)] to-[var(--accent)] flex items-center justify-center text-black font-bold text-2xl shadow-lg">
-                      <div className="transform -rotate-12">FS</div>
+                      <div className="transform -rotate-12">P</div>
                     </div>
                   </div>
                 </div>

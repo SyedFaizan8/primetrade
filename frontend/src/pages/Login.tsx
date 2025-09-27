@@ -52,7 +52,6 @@ export default function Login() {
           <div>
             <div className="flex items-center justify-between">
               <label className="text-xs text-slate-300">Password</label>
-              <Link to="/forgot" className="text-xs text-slate-400 hover:underline">Forgot?</Link>
             </div>
             <div className="relative">
               <input

@@ -1,5 +1,3 @@
-import React from 'react';
-
 export default function PostCard({ post, onEdit, onDelete, isOwner }: any) {
   return (
     <div className="card mb-4 p-4 bg-gradient-to-r from-slate-800/50 to-slate-800/30">

@@ -1,4 +1,4 @@
-import React, { useEffect, useState } from 'react';
+import { useEffect, useState } from 'react';
 import api from '../lib/api';
 import { useAuth } from '../hooks/useAuth';
 import PostCard from '../components/PostCard';
@@ -44,7 +44,7 @@ export default function Dashboard() {
         <div>
           {posts.length === 0 && <div className="text-slate-400">No posts yet</div>}
           {posts.map(p => (
-            <PostCard key={p.id} post={p} isOwner={user?.id === p.authorId} onEdit={(post:any) => setEditing(post)} onDelete={handleDelete} />
+            <PostCard key={p.id} post={p} isOwner={user?.id === p.authorId} onEdit={(post: any) => setEditing(post)} onDelete={handleDelete} />
           ))}
         </div>
       </div>
