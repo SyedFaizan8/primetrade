@@ -1,0 +1,77 @@
+@import "tailwindcss";
+
+:root {
+  --primary: #7c3aed;
+  --accent: #06b6d4;
+  --glass-bg: rgba(255, 255, 255, 0.04);
+  --card-bg: rgba(255, 255, 255, 0.06);
+  --muted: rgba(255, 255, 255, 0.55);
+}
+
+/* small theme enhancements */
+.bg-glass {
+  background: var(--glass-bg);
+  backdrop-filter: blur(6px);
+}
+
+.btn:active {
+  transform: translateY(0);
+}
+
+/* Hero animation */
+.hero {
+  animation: fadeIn 0.35s ease;
+}
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* If you prefer to use Tailwind gradients but pointing to vars: you can use
+   class="bg-gradient-to-r from-[var(--primary)] to-[var(--accent)]"
+   anywhere in your JSX.
+*/
+
+/* Example helper for a rounded logo block */
+.logo-block {
+  border-radius: 0.75rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  font-size: 1.25rem;
+  padding: 0.75rem;
+  background: linear-gradient(90deg, var(--primary), var(--accent));
+}
+.card {
+  background: var(--card-bg);
+  padding: 1.25rem;
+  border-radius: 1rem;
+  box-shadow: 0 8px 28px rgba(2, 6, 23, 0.6);
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  position: relative;
+  overflow: hidden;
+}
+
+.btn {
+  @apply inline-flex items-center gap-2 rounded-md px-4 py-2 font-medium transition-transform;
+  transition: transform 0.14s ease, box-shadow 0.14s ease;
+}
+.btn:hover {
+  transform: translateY(-2px);
+}
+.btn-ghost {
+  @apply border border-white/10 text-white/90 bg-transparent;
+}
+
+.btn-primary {
+  color: black;
+  background-image: linear-gradient(90deg, var(--primary), var(--accent));
+  box-shadow: 0 8px 28px rgba(124, 58, 237, 0.12);
+}
